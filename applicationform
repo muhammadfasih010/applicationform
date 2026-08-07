@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title></title>
+</head>
+
+<body style="background-color:#add8e6;">
+ 
+  <h1 style="font-size:35px;">Application Foam</h1>
+<form>
+  <div style="background-color:#4682b4; font-size:10px"><h1>A.General Questions</h1></div>
+  
+  <lable>Proposed Insured's Name : </lable><br>
+    <input maxlength="1" style="width:25px; height:25px; text-align:center;"
+      <input maxlength="1" style="width:25px; height:25px; text-align:center;"
+        <input maxlength="1" style="width:25px; height:25px; text-align:center;"
+          <input maxlength="1" style="width:25px; height:25px; text-align:center;"
+            <input maxlength="1" style="width:25px; height:25px; text-align:center;"
+              <input maxlength="1" style="width:25px; height:25px; text-align:center;"
+                <input maxlength="1" style="width:25px; height:25px; text-align:center;"
+                  <input maxlength="1" style="width:25px; height:25px; text-align:center;"
+                    <input maxlength="1" style="width:25px; height:25px; text-align:center;">
+  <br>
+  <br>
+        <input maxlength="1" style="width:25px; height:25px; text-align:center;"
+      <input maxlength="1" style="width:25px; height:25px; text-align:center;"
+        <input maxlength="1" style="width:25px; height:25px; text-align:center;"
+          <input maxlength="1" style="width:25px; height:25px; text-align:center;"
+            <input maxlength="1" style="width:25px; height:25px; text-align:center;"
+              <input maxlength="1" style="width:25px; height:25px; text-align:center;"
+                <input maxlength="1" style="width:25px; height:25px; text-align:center;"
+                  <input maxlength="1" style="width:25px; height:25px; text-align:center;"
+                    <input maxlength="1" style="width:25px; height:25px; text-align:center;">
+  
+  <br>
+ <br>
+<lable>Birth Date :</lable>
+  <input type="date">
+  <br>
+  <br>
+  <label>Gender :</label>
+  <input type="radio" name="gender" id="male">
+  <lable for="male">Male</lable>
+  <input type="radio" name="gender" id="Female">
+  <lable for="female">Female</lable><br>
+  <br>
+  <lable>Address:</lable>
+  <input type="text">
+  <br>
+  <br>
+  <lable>Phone Number :</lable>
+  <input type="nunber"><br>
+  <br>
+  <lable>Email Address :</lable>
+  <input type="email"><br>
+  <br>
+  <lable>Id Number :</lable>
+  <input type="number"><br>
+  <br>
+  <lable>Social Security Number :</lable>
+  <input type="number"><br>
+  <br>
+  <lable>Status :</lable>
+  <input type="radio" name="Status"
+  id="Single">
+  <lable for="Single">Single</lable>
+  
+    <input type="radio" name="Status"
+  id="Married">
+  <lable for="Married">Married</lable>
+  
+    <input type="radio" name="Status"
+  id="Divorced">
+  <lable for="Divorced">Divorced</lable>
+  
+    <input type="radio" name="Status"
+  id="Other">
+  <lable for="Other">Other</lable>
+  <br>
+  <br>
+  <lable>Occupation</lable>
+  <input type="text"><br>
+  <br>
+  <lable>Are you a retiree ?</lable>
+  <input type="radio">Yes
+  <input type="radio">No
+  <br>
+  <br>
+  <div><h1 style="background-color:#4682b4; font-size:20px;">B. Type of health Coverage</h1></div>
+  <br>
+  <lable>Employee :</lable>
+  <input type="checkbox" name="Employee" id="Yes">
+  <Lable for="Yes">Yes</Lable>
+  
+ <input type="checkbox" name="Employee" id="No">
+  <Lable for="No">No</Lable><br>
+  <Lable>Plan Choice :</Lable>
+  <input type="text"><br>
+  <br>
+  <lable>Spouse :</lable>
+  <input type="radio" name="Spouse"
+  id="Yes">
+  <lable for="Yes">Yes</lable>
+  <input type="radio" name="Spouse"
+  id="No">
+  <lable for="No">No</lable><br>
+  <lable>Plan Choice :</lable>
+  <input type="text"><br>
+  <br>
+  <lable>Childrens :</lable>
+  <input type="checkbox" name="Childrens" id="Yes">
+  <lable for="Yes">Yes</lable>
+  <input type="checkbox" name="Childrens" id="No">
+  <lable for="No">No</lable><br>
+  <lable>Plan Choice :</lable>
+  <input type="text"><br>
+  <br>
+  <br>
+<p>Complete If Spouse/Children Are Proposed For Insurance :</p>
+  
+  <br>
+  
+  <table border="2" style="border-color:white;">
+    <tr>
+      <th style="width:180px;">Name</th>
+      <th style="width:180px;">SSN NO.</th>
+      <th style="width:220px;">Relationship to proposed insured</th>
+      <th style="width:100px;">Birth Date</th>
+      <th style="width:180px;">Age</th>
+      <th style=" width:180px;">Bec</th>
+    </tr>
+    <tr>
+      <td><input type="text" style="width:180px;"></td>
+      <td><input type="number" style="width:180px;"></td>
+      <td><input type="text" style="width:180px;"></td>
+      <td><input type="date" style="width:180px;"></td>
+      <td><input type="number" style="width:180px;"></td>
+      <td><input type="text" style="width:180px;"></td>
+    </tr>
+    
+    <tr>
+      <td><input type="text" style="width:180px;"></td>
+      <td><input type="number" style="width:180px;"></td>
+      <td><input type="text" style="width:180px;"></td>
+      <td><input type="date" style="width:180px;"></td>
+      <td><input type="number" style="width:180px;"></td>
+      <td><input type="text" style="width:180px;"></td>
+    </tr>
+    
+    <tr>
+      <td><input type="text" style="width:180px;"></td>
+      <td><input type="number" style="width:180px;"></td>
+      <td><input type="text" style="width:180px;"></td>
+      <td><input type="date" style="width:180px;"></td>
+      <td><input type="number" style="width:180px;"></td>
+      <td><input type="text" style="width:180px;"></td>
+    </tr>
+    
+    <tr>
+      <td><input type="text" style="width:180px;"></td>
+      <td><input type="number" style="width:180px;"></td>
+      <td><input type="text" style="width:180px;"></td>
+      <td><input type="date" style="width:180px;"></td>
+      <td><input type="number" style="width:180px;"></td>
+      <td><input type="text" style="width:180px;"></td>
+    </tr>
+    
+    <tr>
+      <td><input type="text" style="width:180px;"></td>
+      <td><input type="number" style="width:180px;"></td>
+      <td><input type="text" style="width:180px;"></td>
+      <td><input type="date" style="width:180px;"></td>
+      <td><input type="number" style="width:180px;"></td>
+      <td><input type="text" style="width:180px;"></td>
+    </tr>
+    
+    
+    
+  </table>
+  
+  
+  
+  <div><h1 style="background-color: #4682b4; font-size:20px;">C. The Policy :</h1></div>
+  <lable>Unit :</lable>
+  <input type="text">
+  <br>
+  <br>
+  <lable>Annual Premium :</lable>
+  <input type="text"><br>
+  <br>
+  <lable>Payment Mode :</lable>
+  <input type="radio" name="Payment Mode" id="Annual">
+  <lable for="Annual">Annual</lable>
+  
+    <input type="radio" name="Payment Mode" id="Semi Annual">
+  <lable for="Semi Annual">Semi Annual</lable>
+  
+    <input type="radio" name="Payment Mode" id="Monthly PAT">
+  <lable for="Monthly PAT">Monthly PAT</lable>
+  <br>
+ <br>
+  <lable>Cash With Application $</lable><br>
+  <input type="text">
+  <br>
+  <lable>Planned modal premium $</lable><br>
+  <input type="text"><br>
+  <br>
+  <p>Terms And Conditions :</p>
+  <br>
+  <p>Improvement should be measured regularly and assessed in order for you know what's beneficial and what is not. This will help you set new targets.</p>
+  
+  <br>
+  <lable>Signatures :</lable><br>
+  <input type="text">
+  <br>
+  <lable>Date :</lable><br>
+  <input type="date">
+  </form>
+</body>
+
+</html>
